@@ -1,3 +1,4 @@
+// Lazy loading with Suspense implemented
 import React, {lazy, Suspense} from 'react';
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 
