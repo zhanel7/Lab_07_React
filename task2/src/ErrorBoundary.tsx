@@ -1,3 +1,4 @@
+// ErrorBoundary catches errors in lazy components
 import React, { Component } from 'react';
 
 interface Props {
